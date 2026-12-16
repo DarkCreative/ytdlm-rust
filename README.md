@@ -38,13 +38,13 @@ Stream live WebM/Opus audio, save seekable files, look up video details, or sear
 
 ## 📊 Performance snapshot
 
-In a paired CLI benchmark on Windows x64, the Rust version had lower median latency across all six measured tasks. The chart compares each Rust median with the JavaScript median for the same workload; smaller bars mean less time. Streaming throughput is shown separately because higher is better.
+In a paired CLI benchmark on Windows x64, the Rust version had lower median latency across all six measured tasks. Bars compare median time with the JavaScript result as the baseline; each row also shows the median and slowest sample. Search CPU, peak memory, and stream throughput are included separately.
 
 <p align="center">
   <img src="docs/assets/benchmark-results.svg" alt="Paired CLI benchmark chart: Rust median latency is 33 to 55 percent of JavaScript across six tasks, with 1.88 times the streaming throughput." width="100%">
 </p>
 
-<p align="center"><sub>12 paired fresh-process runs · Guest format 251 · Windows x64 · <a href="docs/PERFORMANCE.md">Full benchmark report and methodology</a></sub></p>
+<p align="center"><sub>12 paired fresh-process samples for startup, info, search, and streaming · 4 complete downloads per implementation · Guest format 251 · Windows x64 · <a href="docs/PERFORMANCE.md">Full benchmark report and methodology</a></sub></p>
 
 ## 🚀 Get started
 
