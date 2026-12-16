@@ -1,0 +1,16 @@
+PERF search request setup 41.2µs; headers HTTP/2.0 status 200 in 1.0316835s
+PERF search body 477684 bytes in 29.1842ms
+PERF search JSON parse 4.1714ms
+PERF search collect 5 results in 113.9µs; total 1.0652881s
+PERF search request setup 35.9µs; headers HTTP/2.0 status 200 in 960.3463ms
+PERF search body 476587 bytes in 30.9029ms
+PERF search JSON parse 3.9597ms
+PERF search collect 5 results in 47.4µs; total 995.3957ms
+PERF search request setup 41.7µs; headers HTTP/2.0 status 200 in 989.3851ms
+PERF search body 441559 bytes in 28.2082ms
+PERF search JSON parse 3.0385ms
+PERF search collect 5 results in 46.1µs; total 1.0210168s
+PERF search request setup 38.8µs; headers HTTP/2.0 status 200 in 1.0660258s
+PERF search body 476755 bytes in 72.1904ms
+PERF search JSON parse 3.5684ms
+PERF search collect 5 results in 55.9µs; total 1.1420847s

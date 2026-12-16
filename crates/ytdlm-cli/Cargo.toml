@@ -1,0 +1,31 @@
+[package]
+name = "ytdlm-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Native Rust CLI for ytdlm SABR UMP audio streaming and downloading"
+repository = "https://github.com/yt-dlm/ytdlm"
+readme = "../../README.md"
+keywords = ["audio", "opus", "webm", "youtube", "cli"]
+categories = ["command-line-utilities", "multimedia::audio", "network-programming"]
+
+[[bin]]
+name = "ytdlm"
+path = "src/main.rs"
+
+[features]
+default = ["server"]
+server = ["ytdlm-rs/server"]
+
+[dependencies]
+clap.workspace = true
+futures-util.workspace = true
+serde_json.workspace = true
+tempfile.workspace = true
+tokio.workspace = true
+ytdlm-rs = { workspace = true }
+
+[lints]
+workspace = true

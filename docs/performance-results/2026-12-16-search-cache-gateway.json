@@ -1,0 +1,803 @@
+{
+    "schema":  "ytdlm-performance-v1",
+    "generated_at_utc":  "2026-12-16T16:17:09.7082943Z",
+    "target":  "aqz-KE-bpKQ",
+    "format":  251,
+    "guest":  true,
+    "speed":  "1.0",
+    "stream_window_seconds":  3,
+    "sabr_pipeline_depth":  6,
+    "node_version":  "v24.18.0",
+    "rust_version":  "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "ffmpeg_available":  false,
+    "host":  {
+                 "os":  "Microsoft Windows NT 10.0.26200.0",
+                 "architecture":  "X64",
+                 "processor_count":  12
+             },
+    "method":  "One warm-up per implementation; paired runs alternate implementation order; elapsed times include process startup and YouTube/network latency; Rust SABR pipeline depth is 6; Rust cache is isolated to this benchmark and shared across its subprocesses.",
+    "summary":  [
+                    {
+                        "variant":  "JavaScript",
+                        "scenario":  "startup",
+                        "samples":  1,
+                        "max_wall_ms":  63.36,
+                        "max_first_byte_ms":  null,
+                        "max_first_cluster_marker_ms":  null,
+                        "min_bytes_per_second_after_first_cluster":  null,
+                        "min_bytes_per_second":  null,
+                        "median_wall_ms":  63.36,
+                        "median_first_byte_ms":  null,
+                        "median_first_cluster_marker_ms":  null,
+                        "median_bytes_per_second":  null,
+                        "median_bytes_per_second_after_first_cluster":  null,
+                        "median_cpu_ms":  62.5,
+                        "median_peak_working_set_mb":  20.96,
+                        "download_bytes":  null,
+                        "download_sha256":  null,
+                        "download_size_consistent":  null,
+                        "download_sha256_consistent":  null
+                    },
+                    {
+                        "variant":  "Rust",
+                        "scenario":  "startup",
+                        "samples":  1,
+                        "max_wall_ms":  18.29,
+                        "max_first_byte_ms":  null,
+                        "max_first_cluster_marker_ms":  null,
+                        "min_bytes_per_second_after_first_cluster":  null,
+                        "min_bytes_per_second":  null,
+                        "median_wall_ms":  18.29,
+                        "median_first_byte_ms":  null,
+                        "median_first_cluster_marker_ms":  null,
+                        "median_bytes_per_second":  null,
+                        "median_bytes_per_second_after_first_cluster":  null,
+                        "median_cpu_ms":  0,
+                        "median_peak_working_set_mb":  2.5,
+                        "download_bytes":  null,
+                        "download_sha256":  null,
+                        "download_size_consistent":  null,
+                        "download_sha256_consistent":  null
+                    },
+                    {
+                        "variant":  "JavaScript",
+                        "scenario":  "info",
+                        "samples":  1,
+                        "max_wall_ms":  657.07,
+                        "max_first_byte_ms":  null,
+                        "max_first_cluster_marker_ms":  null,
+                        "min_bytes_per_second_after_first_cluster":  null,
+                        "min_bytes_per_second":  null,
+                        "median_wall_ms":  657.07,
+                        "median_first_byte_ms":  null,
+                        "median_first_cluster_marker_ms":  null,
+                        "median_bytes_per_second":  null,
+                        "median_bytes_per_second_after_first_cluster":  null,
+                        "median_cpu_ms":  312.5,
+                        "median_peak_working_set_mb":  78.6,
+                        "download_bytes":  null,
+                        "download_sha256":  null,
+                        "download_size_consistent":  null,
+                        "download_sha256_consistent":  null
+                    },
+                    {
+                        "variant":  "Rust",
+                        "scenario":  "info",
+                        "samples":  1,
+                        "max_wall_ms":  523.24,
+                        "max_first_byte_ms":  null,
+                        "max_first_cluster_marker_ms":  null,
+                        "min_bytes_per_second_after_first_cluster":  null,
+                        "min_bytes_per_second":  null,
+                        "median_wall_ms":  523.24,
+                        "median_first_byte_ms":  null,
+                        "median_first_cluster_marker_ms":  null,
+                        "median_bytes_per_second":  null,
+                        "median_bytes_per_second_after_first_cluster":  null,
+                        "median_cpu_ms":  218.75,
+                        "median_peak_working_set_mb":  18.68,
+                        "download_bytes":  null,
+                        "download_sha256":  null,
+                        "download_size_consistent":  null,
+                        "download_sha256_consistent":  null
+                    },
+                    {
+                        "variant":  "JavaScript",
+                        "scenario":  "search",
+                        "samples":  1,
+                        "max_wall_ms":  920.05,
+                        "max_first_byte_ms":  null,
+                        "max_first_cluster_marker_ms":  null,
+                        "min_bytes_per_second_after_first_cluster":  null,
+                        "min_bytes_per_second":  null,
+                        "median_wall_ms":  920.05,
+                        "median_first_byte_ms":  null,
+                        "median_first_cluster_marker_ms":  null,
+                        "median_bytes_per_second":  null,
+                        "median_bytes_per_second_after_first_cluster":  null,
+                        "median_cpu_ms":  203.12,
+                        "median_peak_working_set_mb":  73.26,
+                        "download_bytes":  null,
+                        "download_sha256":  null,
+                        "download_size_consistent":  null,
+                        "download_sha256_consistent":  null
+                    },
+                    {
+                        "variant":  "Rust",
+                        "scenario":  "search",
+                        "samples":  1,
+                        "max_wall_ms":  926.87,
+                        "max_first_byte_ms":  null,
+                        "max_first_cluster_marker_ms":  null,
+                        "min_bytes_per_second_after_first_cluster":  null,
+                        "min_bytes_per_second":  null,
+                        "median_wall_ms":  926.87,
+                        "median_first_byte_ms":  null,
+                        "median_first_cluster_marker_ms":  null,
+                        "median_bytes_per_second":  null,
+                        "median_bytes_per_second_after_first_cluster":  null,
+                        "median_cpu_ms":  218.75,
+                        "median_peak_working_set_mb":  20.57,
+                        "download_bytes":  null,
+                        "download_sha256":  null,
+                        "download_size_consistent":  null,
+                        "download_sha256_consistent":  null
+                    },
+                    {
+                        "variant":  "JavaScript",
+                        "scenario":  "stream",
+                        "samples":  1,
+                        "max_wall_ms":  3024.36,
+                        "max_first_byte_ms":  996.52,
+                        "max_first_cluster_marker_ms":  1013.13,
+                        "min_bytes_per_second_after_first_cluster":  3671001.82,
+                        "min_bytes_per_second":  2441317.83,
+                        "median_wall_ms":  3024.36,
+                        "median_first_byte_ms":  996.52,
+                        "median_first_cluster_marker_ms":  1013.13,
+                        "median_bytes_per_second":  2441317.83,
+                        "median_bytes_per_second_after_first_cluster":  3671001.82,
+                        "median_cpu_ms":  562.5,
+                        "median_peak_working_set_mb":  88.36,
+                        "download_bytes":  null,
+                        "download_sha256":  null,
+                        "download_size_consistent":  null,
+                        "download_sha256_consistent":  null
+                    },
+                    {
+                        "variant":  "Rust",
+                        "scenario":  "stream",
+                        "samples":  1,
+                        "max_wall_ms":  2015.93,
+                        "max_first_byte_ms":  649.03,
+                        "max_first_cluster_marker_ms":  650.33,
+                        "min_bytes_per_second_after_first_cluster":  7473153.19,
+                        "min_bytes_per_second":  5062438.68,
+                        "median_wall_ms":  2015.93,
+                        "median_first_byte_ms":  649.03,
+                        "median_first_cluster_marker_ms":  650.33,
+                        "median_bytes_per_second":  5062438.68,
+                        "median_bytes_per_second_after_first_cluster":  7473153.19,
+                        "median_cpu_ms":  671.88,
+                        "median_peak_working_set_mb":  55.87,
+                        "download_bytes":  null,
+                        "download_sha256":  null,
+                        "download_size_consistent":  null,
+                        "download_sha256_consistent":  null
+                    },
+                    {
+                        "variant":  "JavaScript",
+                        "scenario":  "download",
+                        "samples":  1,
+                        "max_wall_ms":  3553.92,
+                        "max_first_byte_ms":  null,
+                        "max_first_cluster_marker_ms":  null,
+                        "min_bytes_per_second_after_first_cluster":  null,
+                        "min_bytes_per_second":  2871948.16,
+                        "median_wall_ms":  3553.92,
+                        "median_first_byte_ms":  null,
+                        "median_first_cluster_marker_ms":  null,
+                        "median_bytes_per_second":  2871948.16,
+                        "median_bytes_per_second_after_first_cluster":  null,
+                        "median_cpu_ms":  906.25,
+                        "median_peak_working_set_mb":  95.58,
+                        "download_bytes":  10206674,
+                        "download_sha256":  "f3c47ce00a91c2b4bb558f8b5c5927175ff1f70564a9f58f3f68f2a170d62c4c",
+                        "download_size_consistent":  true,
+                        "download_sha256_consistent":  true
+                    },
+                    {
+                        "variant":  "Rust",
+                        "scenario":  "download",
+                        "samples":  1,
+                        "max_wall_ms":  2161.92,
+                        "max_first_byte_ms":  null,
+                        "max_first_cluster_marker_ms":  null,
+                        "min_bytes_per_second_after_first_cluster":  null,
+                        "min_bytes_per_second":  4721115.49,
+                        "median_wall_ms":  2161.92,
+                        "median_first_byte_ms":  null,
+                        "median_first_cluster_marker_ms":  null,
+                        "median_bytes_per_second":  4721115.49,
+                        "median_bytes_per_second_after_first_cluster":  null,
+                        "median_cpu_ms":  640.62,
+                        "median_peak_working_set_mb":  55.69,
+                        "download_bytes":  10206674,
+                        "download_sha256":  "f3c47ce00a91c2b4bb558f8b5c5927175ff1f70564a9f58f3f68f2a170d62c4c",
+                        "download_size_consistent":  true,
+                        "download_sha256_consistent":  true
+                    }
+                ],
+    "comparison":  [
+                       {
+                           "scenario":  "startup",
+                           "metrics":  {
+                                           "wall_ms":  {
+                                                           "javascript":  63.36,
+                                                           "rust":  18.29,
+                                                           "rust_minus_javascript":  -45.07,
+                                                           "rust_over_javascript":  0.289,
+                                                           "percent_change":  -71.13
+                                                       },
+                                           "first_byte_ms":  null,
+                                           "first_cluster_marker_ms":  null,
+                                           "average_bytes_per_second":  null,
+                                           "bytes_per_second_after_first_cluster":  null,
+                                           "cpu_ms":  {
+                                                          "javascript":  62.5,
+                                                          "rust":  0,
+                                                          "rust_minus_javascript":  -62.5,
+                                                          "rust_over_javascript":  0,
+                                                          "percent_change":  -100
+                                                      },
+                                           "peak_working_set_mb":  {
+                                                                       "javascript":  20.96,
+                                                                       "rust":  2.5,
+                                                                       "rust_minus_javascript":  -18.46,
+                                                                       "rust_over_javascript":  0.119,
+                                                                       "percent_change":  -88.07
+                                                                   }
+                                       },
+                           "download_sizes_match":  null,
+                           "download_sha256_match":  null
+                       },
+                       {
+                           "scenario":  "info",
+                           "metrics":  {
+                                           "wall_ms":  {
+                                                           "javascript":  657.07,
+                                                           "rust":  523.24,
+                                                           "rust_minus_javascript":  -133.83,
+                                                           "rust_over_javascript":  0.796,
+                                                           "percent_change":  -20.37
+                                                       },
+                                           "first_byte_ms":  null,
+                                           "first_cluster_marker_ms":  null,
+                                           "average_bytes_per_second":  null,
+                                           "bytes_per_second_after_first_cluster":  null,
+                                           "cpu_ms":  {
+                                                          "javascript":  312.5,
+                                                          "rust":  218.75,
+                                                          "rust_minus_javascript":  -93.75,
+                                                          "rust_over_javascript":  0.7,
+                                                          "percent_change":  -30
+                                                      },
+                                           "peak_working_set_mb":  {
+                                                                       "javascript":  78.6,
+                                                                       "rust":  18.68,
+                                                                       "rust_minus_javascript":  -59.92,
+                                                                       "rust_over_javascript":  0.238,
+                                                                       "percent_change":  -76.23
+                                                                   }
+                                       },
+                           "download_sizes_match":  null,
+                           "download_sha256_match":  null
+                       },
+                       {
+                           "scenario":  "search",
+                           "metrics":  {
+                                           "wall_ms":  {
+                                                           "javascript":  920.05,
+                                                           "rust":  926.87,
+                                                           "rust_minus_javascript":  6.82,
+                                                           "rust_over_javascript":  1.007,
+                                                           "percent_change":  0.74
+                                                       },
+                                           "first_byte_ms":  null,
+                                           "first_cluster_marker_ms":  null,
+                                           "average_bytes_per_second":  null,
+                                           "bytes_per_second_after_first_cluster":  null,
+                                           "cpu_ms":  {
+                                                          "javascript":  203.12,
+                                                          "rust":  218.75,
+                                                          "rust_minus_javascript":  15.63,
+                                                          "rust_over_javascript":  1.077,
+                                                          "percent_change":  7.69
+                                                      },
+                                           "peak_working_set_mb":  {
+                                                                       "javascript":  73.26,
+                                                                       "rust":  20.57,
+                                                                       "rust_minus_javascript":  -52.69,
+                                                                       "rust_over_javascript":  0.281,
+                                                                       "percent_change":  -71.92
+                                                                   }
+                                       },
+                           "download_sizes_match":  null,
+                           "download_sha256_match":  null
+                       },
+                       {
+                           "scenario":  "stream",
+                           "metrics":  {
+                                           "wall_ms":  {
+                                                           "javascript":  3024.36,
+                                                           "rust":  2015.93,
+                                                           "rust_minus_javascript":  -1008.43,
+                                                           "rust_over_javascript":  0.667,
+                                                           "percent_change":  -33.34
+                                                       },
+                                           "first_byte_ms":  {
+                                                                 "javascript":  996.52,
+                                                                 "rust":  649.03,
+                                                                 "rust_minus_javascript":  -347.49,
+                                                                 "rust_over_javascript":  0.651,
+                                                                 "percent_change":  -34.87
+                                                             },
+                                           "first_cluster_marker_ms":  {
+                                                                           "javascript":  1013.13,
+                                                                           "rust":  650.33,
+                                                                           "rust_minus_javascript":  -362.8,
+                                                                           "rust_over_javascript":  0.642,
+                                                                           "percent_change":  -35.81
+                                                                       },
+                                           "average_bytes_per_second":  {
+                                                                            "javascript":  2441317.83,
+                                                                            "rust":  5062438.68,
+                                                                            "rust_minus_javascript":  2621120.85,
+                                                                            "rust_over_javascript":  2.074,
+                                                                            "percent_change":  107.36
+                                                                        },
+                                           "bytes_per_second_after_first_cluster":  {
+                                                                                        "javascript":  3671001.82,
+                                                                                        "rust":  7473153.19,
+                                                                                        "rust_minus_javascript":  3802151.37,
+                                                                                        "rust_over_javascript":  2.036,
+                                                                                        "percent_change":  103.57
+                                                                                    },
+                                           "cpu_ms":  {
+                                                          "javascript":  562.5,
+                                                          "rust":  671.88,
+                                                          "rust_minus_javascript":  109.38,
+                                                          "rust_over_javascript":  1.194,
+                                                          "percent_change":  19.45
+                                                      },
+                                           "peak_working_set_mb":  {
+                                                                       "javascript":  88.36,
+                                                                       "rust":  55.87,
+                                                                       "rust_minus_javascript":  -32.49,
+                                                                       "rust_over_javascript":  0.632,
+                                                                       "percent_change":  -36.77
+                                                                   }
+                                       },
+                           "download_sizes_match":  null,
+                           "download_sha256_match":  null
+                       },
+                       {
+                           "scenario":  "download",
+                           "metrics":  {
+                                           "wall_ms":  {
+                                                           "javascript":  3553.92,
+                                                           "rust":  2161.92,
+                                                           "rust_minus_javascript":  -1392,
+                                                           "rust_over_javascript":  0.608,
+                                                           "percent_change":  -39.17
+                                                       },
+                                           "first_byte_ms":  null,
+                                           "first_cluster_marker_ms":  null,
+                                           "average_bytes_per_second":  {
+                                                                            "javascript":  2871948.16,
+                                                                            "rust":  4721115.49,
+                                                                            "rust_minus_javascript":  1849167.33,
+                                                                            "rust_over_javascript":  1.644,
+                                                                            "percent_change":  64.39
+                                                                        },
+                                           "bytes_per_second_after_first_cluster":  null,
+                                           "cpu_ms":  {
+                                                          "javascript":  906.25,
+                                                          "rust":  640.62,
+                                                          "rust_minus_javascript":  -265.63,
+                                                          "rust_over_javascript":  0.707,
+                                                          "percent_change":  -29.31
+                                                      },
+                                           "peak_working_set_mb":  {
+                                                                       "javascript":  95.58,
+                                                                       "rust":  55.69,
+                                                                       "rust_minus_javascript":  -39.89,
+                                                                       "rust_over_javascript":  0.583,
+                                                                       "percent_change":  -41.73
+                                                                   }
+                                       },
+                           "download_sizes_match":  true,
+                           "download_sha256_match":  true
+                       }
+                   ],
+    "samples":  [
+                    {
+                        "variant":  "JavaScript",
+                        "scenario":  "startup",
+                        "wall_ms":  63.36,
+                        "first_byte_ms":  null,
+                        "first_cluster_marker_ms":  null,
+                        "first_cluster_byte_offset":  null,
+                        "bytes_stdout":  7,
+                        "output_file_bytes":  0,
+                        "output_sha256":  null,
+                        "json_valid":  null,
+                        "average_bytes_per_second":  null,
+                        "bytes_per_second_after_first_cluster":  null,
+                        "cpu_ms":  62.5,
+                        "peak_working_set_mb":  20.96,
+                        "exit_code":  0,
+                        "terminated_at_window":  false,
+                        "stderr":  "",
+                        "run":  1
+                    },
+                    {
+                        "variant":  "Rust",
+                        "scenario":  "startup",
+                        "wall_ms":  18.29,
+                        "first_byte_ms":  null,
+                        "first_cluster_marker_ms":  null,
+                        "first_cluster_byte_offset":  null,
+                        "bytes_stdout":  12,
+                        "output_file_bytes":  0,
+                        "output_sha256":  null,
+                        "json_valid":  null,
+                        "average_bytes_per_second":  null,
+                        "bytes_per_second_after_first_cluster":  null,
+                        "cpu_ms":  0,
+                        "peak_working_set_mb":  2.5,
+                        "exit_code":  0,
+                        "terminated_at_window":  false,
+                        "stderr":  "",
+                        "run":  1
+                    },
+                    {
+                        "variant":  "JavaScript",
+                        "scenario":  "info",
+                        "wall_ms":  657.07,
+                        "first_byte_ms":  null,
+                        "first_cluster_marker_ms":  null,
+                        "first_cluster_byte_offset":  null,
+                        "bytes_stdout":  723,
+                        "output_file_bytes":  0,
+                        "output_sha256":  null,
+                        "json_valid":  true,
+                        "average_bytes_per_second":  null,
+                        "bytes_per_second_after_first_cluster":  null,
+                        "cpu_ms":  312.5,
+                        "peak_working_set_mb":  78.6,
+                        "exit_code":  0,
+                        "terminated_at_window":  false,
+                        "stderr":  "",
+                        "run":  1
+                    },
+                    {
+                        "variant":  "Rust",
+                        "scenario":  "info",
+                        "wall_ms":  523.24,
+                        "first_byte_ms":  null,
+                        "first_cluster_marker_ms":  null,
+                        "first_cluster_byte_offset":  null,
+                        "bytes_stdout":  770,
+                        "output_file_bytes":  0,
+                        "output_sha256":  null,
+                        "json_valid":  true,
+                        "average_bytes_per_second":  null,
+                        "bytes_per_second_after_first_cluster":  null,
+                        "cpu_ms":  218.75,
+                        "peak_working_set_mb":  18.68,
+                        "exit_code":  0,
+                        "terminated_at_window":  false,
+                        "stderr":  "",
+                        "run":  1
+                    },
+                    {
+                        "variant":  "JavaScript",
+                        "scenario":  "search",
+                        "wall_ms":  920.05,
+                        "first_byte_ms":  null,
+                        "first_cluster_marker_ms":  null,
+                        "first_cluster_byte_offset":  null,
+                        "bytes_stdout":  1924,
+                        "output_file_bytes":  0,
+                        "output_sha256":  null,
+                        "json_valid":  true,
+                        "average_bytes_per_second":  null,
+                        "bytes_per_second_after_first_cluster":  null,
+                        "cpu_ms":  203.12,
+                        "peak_working_set_mb":  73.26,
+                        "exit_code":  0,
+                        "terminated_at_window":  false,
+                        "stderr":  "",
+                        "run":  1
+                    },
+                    {
+                        "variant":  "Rust",
+                        "scenario":  "search",
+                        "wall_ms":  926.87,
+                        "first_byte_ms":  null,
+                        "first_cluster_marker_ms":  null,
+                        "first_cluster_byte_offset":  null,
+                        "bytes_stdout":  2169,
+                        "output_file_bytes":  0,
+                        "output_sha256":  null,
+                        "json_valid":  true,
+                        "average_bytes_per_second":  null,
+                        "bytes_per_second_after_first_cluster":  null,
+                        "cpu_ms":  218.75,
+                        "peak_working_set_mb":  20.57,
+                        "exit_code":  0,
+                        "terminated_at_window":  false,
+                        "stderr":  "",
+                        "run":  1
+                    },
+                    {
+                        "variant":  "JavaScript",
+                        "scenario":  "stream",
+                        "wall_ms":  3024.36,
+                        "first_byte_ms":  996.52,
+                        "first_cluster_marker_ms":  1013.13,
+                        "first_cluster_byte_offset":  195,
+                        "bytes_stdout":  7383424,
+                        "output_file_bytes":  0,
+                        "output_sha256":  null,
+                        "json_valid":  null,
+                        "average_bytes_per_second":  2441317.83,
+                        "bytes_per_second_after_first_cluster":  3671001.82,
+                        "cpu_ms":  562.5,
+                        "peak_working_set_mb":  88.36,
+                        "exit_code":  -1,
+                        "terminated_at_window":  true,
+                        "stderr":  null,
+                        "run":  1
+                    },
+                    {
+                        "variant":  "Rust",
+                        "scenario":  "stream",
+                        "wall_ms":  2015.93,
+                        "first_byte_ms":  649.03,
+                        "first_cluster_marker_ms":  650.33,
+                        "first_cluster_byte_offset":  184,
+                        "bytes_stdout":  10205522,
+                        "output_file_bytes":  0,
+                        "output_sha256":  null,
+                        "json_valid":  null,
+                        "average_bytes_per_second":  5062438.68,
+                        "bytes_per_second_after_first_cluster":  7473153.19,
+                        "cpu_ms":  671.88,
+                        "peak_working_set_mb":  55.87,
+                        "exit_code":  0,
+                        "terminated_at_window":  false,
+                        "stderr":  null,
+                        "run":  1
+                    },
+                    {
+                        "variant":  "JavaScript",
+                        "scenario":  "download",
+                        "wall_ms":  3553.92,
+                        "first_byte_ms":  null,
+                        "first_cluster_marker_ms":  null,
+                        "first_cluster_byte_offset":  null,
+                        "bytes_stdout":  0,
+                        "output_file_bytes":  10206674,
+                        "output_sha256":  "f3c47ce00a91c2b4bb558f8b5c5927175ff1f70564a9f58f3f68f2a170d62c4c",
+                        "json_valid":  null,
+                        "average_bytes_per_second":  2871948.16,
+                        "bytes_per_second_after_first_cluster":  null,
+                        "cpu_ms":  906.25,
+                        "peak_working_set_mb":  95.58,
+                        "exit_code":  0,
+                        "terminated_at_window":  false,
+                        "stderr":  "",
+                        "run":  1
+                    },
+                    {
+                        "variant":  "Rust",
+                        "scenario":  "download",
+                        "wall_ms":  2161.92,
+                        "first_byte_ms":  null,
+                        "first_cluster_marker_ms":  null,
+                        "first_cluster_byte_offset":  null,
+                        "bytes_stdout":  0,
+                        "output_file_bytes":  10206674,
+                        "output_sha256":  "f3c47ce00a91c2b4bb558f8b5c5927175ff1f70564a9f58f3f68f2a170d62c4c",
+                        "json_valid":  null,
+                        "average_bytes_per_second":  4721115.49,
+                        "bytes_per_second_after_first_cluster":  null,
+                        "cpu_ms":  640.62,
+                        "peak_working_set_mb":  55.69,
+                        "exit_code":  0,
+                        "terminated_at_window":  false,
+                        "stderr":  "",
+                        "run":  1
+                    }
+                ],
+    "gateway":  [
+                    {
+                        "variant":  "JavaScript",
+                        "gateway_startup_until_health_ms":  533.12,
+                        "health_ms":  [
+                                          5.47,
+                                          0.45,
+                                          0.5,
+                                          0.29,
+                                          0.67,
+                                          0.31
+                                      ],
+                        "health_median_ms":  0.48,
+                        "info_ms":  [
+                                        554.19,
+                                        229.47,
+                                        175.88,
+                                        167.97,
+                                        138.48,
+                                        147.64
+                                    ],
+                        "info_median_ms":  171.92,
+                        "search_ms":  [
+                                          746.93,
+                                          639.8,
+                                          508.57,
+                                          605.18,
+                                          518.19,
+                                          655.44
+                                      ],
+                        "search_median_ms":  622.49,
+                        "stream_headers_ms":  [
+                                                  298.58,
+                                                  256.38,
+                                                  272.13,
+                                                  294.97,
+                                                  282.59,
+                                                  277.72
+                                              ],
+                        "stream_headers_median_ms":  280.15,
+                        "stream_first_chunk_ms":  [
+                                                      303.5,
+                                                      256.44,
+                                                      272.19,
+                                                      295.02,
+                                                      282.65,
+                                                      277.77
+                                                  ],
+                        "stream_first_chunk_median_ms":  280.21,
+                        "stream_first_chunk_bytes":  [
+                                                         195,
+                                                         195,
+                                                         195,
+                                                         195,
+                                                         195,
+                                                         195
+                                                     ],
+                        "cpu_ms":  640.62,
+                        "peak_working_set_mb":  91.39
+                    },
+                    {
+                        "variant":  "Rust",
+                        "gateway_startup_until_health_ms":  1030.82,
+                        "health_ms":  [
+                                          0.3,
+                                          0.2,
+                                          0.27,
+                                          0.35,
+                                          0.44,
+                                          0.28
+                                      ],
+                        "health_median_ms":  0.29,
+                        "info_ms":  [
+                                        141.99,
+                                        0.27,
+                                        0.26,
+                                        0.18,
+                                        0.23,
+                                        0.26
+                                    ],
+                        "info_median_ms":  0.26,
+                        "search_ms":  [
+                                          536.57,
+                                          0.35,
+                                          0.18,
+                                          0.16,
+                                          0.26,
+                                          0.26
+                                      ],
+                        "search_median_ms":  0.26,
+                        "stream_headers_ms":  [
+                                                  7.12,
+                                                  8.17,
+                                                  6.36,
+                                                  5.04,
+                                                  5.22,
+                                                  5.45
+                                              ],
+                        "stream_headers_median_ms":  5.9,
+                        "stream_first_chunk_ms":  [
+                                                      127.46,
+                                                      126.52,
+                                                      123.98,
+                                                      121.22,
+                                                      123.69,
+                                                      136.83
+                                                  ],
+                        "stream_first_chunk_median_ms":  125.25,
+                        "stream_first_chunk_bytes":  [
+                                                         184,
+                                                         184,
+                                                         184,
+                                                         184,
+                                                         184,
+                                                         184
+                                                     ],
+                        "cpu_ms":  593.75,
+                        "peak_working_set_mb":  56.59
+                    }
+                ],
+    "gateway_comparison":  {
+                               "gateway_startup_until_health_ms":  {
+                                                                       "javascript":  533.12,
+                                                                       "rust":  1030.82,
+                                                                       "rust_minus_javascript":  497.7,
+                                                                       "rust_over_javascript":  1.934,
+                                                                       "percent_change":  93.36
+                                                                   },
+                               "health_ms":  {
+                                                 "javascript":  0.48,
+                                                 "rust":  0.29,
+                                                 "rust_minus_javascript":  -0.19,
+                                                 "rust_over_javascript":  0.604,
+                                                 "percent_change":  -39.58
+                                             },
+                               "info_ms":  {
+                                               "javascript":  171.92,
+                                               "rust":  0.26,
+                                               "rust_minus_javascript":  -171.66,
+                                               "rust_over_javascript":  0.002,
+                                               "percent_change":  -99.85
+                                           },
+                               "search_ms":  {
+                                                 "javascript":  622.49,
+                                                 "rust":  0.26,
+                                                 "rust_minus_javascript":  -622.23,
+                                                 "rust_over_javascript":  0,
+                                                 "percent_change":  -99.96
+                                             },
+                               "stream_headers_ms":  {
+                                                         "javascript":  280.15,
+                                                         "rust":  5.9,
+                                                         "rust_minus_javascript":  -274.25,
+                                                         "rust_over_javascript":  0.021,
+                                                         "percent_change":  -97.89
+                                                     },
+                               "stream_first_chunk_ms":  {
+                                                             "javascript":  280.21,
+                                                             "rust":  125.25,
+                                                             "rust_minus_javascript":  -154.96,
+                                                             "rust_over_javascript":  0.447,
+                                                             "percent_change":  -55.3
+                                                         },
+                               "cpu_ms":  {
+                                              "javascript":  640.62,
+                                              "rust":  593.75,
+                                              "rust_minus_javascript":  -46.87,
+                                              "rust_over_javascript":  0.927,
+                                              "percent_change":  -7.32
+                                          },
+                               "peak_working_set_mb":  {
+                                                           "javascript":  91.39,
+                                                           "rust":  56.59,
+                                                           "rust_minus_javascript":  -34.8,
+                                                           "rust_over_javascript":  0.619,
+                                                           "percent_change":  -38.08
+                                                       }
+                           }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "binary": "target/ytdlm-before-direct-guest.exe",
+    "ms": 1201.57
+  },
+  {
+    "binary": "target/release/ytdlm.exe",
+    "ms": 773.63
+  },
+  {
+    "binary": "target/release/ytdlm.exe",
+    "ms": 747.72
+  },
+  {
+    "binary": "target/ytdlm-before-direct-guest.exe",
+    "ms": 977.05
+  },
+  {
+    "binary": "target/ytdlm-before-direct-guest.exe",
+    "ms": 943.14
+  },
+  {
+    "binary": "target/release/ytdlm.exe",
+    "ms": 780.86
+  },
+  {
+    "binary": "target/release/ytdlm.exe",
+    "ms": 833.73
+  },
+  {
+    "binary": "target/ytdlm-before-direct-guest.exe",
+    "ms": 1965.95
+  },
+  {
+    "binary": "target/ytdlm-before-direct-guest.exe",
+    "ms": 944.97
+  },
+  {
+    "binary": "target/release/ytdlm.exe",
+    "ms": 1000.02
+  },
+  {
+    "binary": "target/release/ytdlm.exe",
+    "ms": 897.87
+  },
+  {
+    "binary": "target/ytdlm-before-direct-guest.exe",
+    "ms": 861.35
+  }
+]

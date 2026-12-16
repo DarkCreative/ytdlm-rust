@@ -1,0 +1,8 @@
+sdks/
+.github/
+test/
+*.webm
+*.opus
+*.m4a
+*.log
+*.tgz

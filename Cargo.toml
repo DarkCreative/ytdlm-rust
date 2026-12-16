@@ -1,0 +1,51 @@
+[workspace]
+members = ["sdks/rust", "crates/ytdlm-cli"]
+default-members = ["sdks/rust", "crates/ytdlm-cli"]
+resolver = "3"
+
+[workspace.package]
+version = "2.0.0"
+edition = "2024"
+rust-version = "1.89"
+license = "GPL-3.0-only"
+authors = ["yt-dlm"]
+
+[workspace.dependencies]
+axum = { version = "0.8.9", default-features = false, features = ["http1", "json", "query", "tokio"] }
+base64 = "0.23.1"
+brotli-decompressor = "6.4.2"
+bytes = "1.12.1"
+clap = { version = "4.6.7", features = ["derive", "env"] }
+directories = "6.0.0"
+futures-util = "0.3.34"
+h3 = "0.0.8"
+h3-quinn = "0.0.10"
+http = "1.5.0"
+http-body-util = "0.1.5"
+quinn = { version = "0.11.12", default-features = false, features = ["runtime-tokio", "rustls-ring", "ring"] }
+regex = "1.13.1"
+reqwest = { version = "0.13.5", default-features = false, features = ["brotli", "http2", "json", "rustls", "stream"] }
+rquickjs = { version = "0.14.0", features = ["parallel"] }
+rustls = { version = "0.23.46", default-features = false, features = ["ring", "std", "tls12"] }
+rustls-platform-verifier = "0.7.1"
+secrecy = "0.10.3"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+subtle = "2.6.1"
+tempfile = "3.27.0"
+thiserror = "2.0.21"
+tokio = { version = "1.54.1", features = ["fs", "io-std", "io-util", "macros", "net", "process", "rt-multi-thread", "signal", "sync", "time"] }
+tokio-stream = "0.1.19"
+tokio-util = { version = "0.7.20", features = ["io", "rt"] }
+url = "2.5.8"
+urlencoding = "2.1"
+uuid = { version = "1.29.2", features = ["v4"] }
+ytdlm-rs = { path = "sdks/rust", version = "2.0.0", default-features = false }
+
+[workspace.lints.rust]
+unsafe_code = "deny"
+
+[workspace.lints.clippy]
+all = "warn"
+pedantic = "warn"

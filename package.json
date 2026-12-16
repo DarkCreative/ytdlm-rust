@@ -1,0 +1,53 @@
+{
+  "name": "@ytdlm/ytdlm",
+  "version": "1.1.1",
+  "description": "Dependency-free Node.js SABR/UMP WebM/Opus streaming library, CLI, and HTTP gateway.",
+  "author": "yt-dlm",
+  "homepage": "https://github.com/yt-dlm/ytdlm#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yt-dlm/ytdlm.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yt-dlm/ytdlm/issues"
+  },
+  "main": "./src/index.js",
+  "exports": {
+    ".": {
+      "import": "./src/index.mjs",
+      "require": "./src/index.js"
+    }
+  },
+  "bin": {
+    "ytdlm": "bin/ytdlm.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "LICENSE",
+    "LICENSE-MIT",
+    "DISCLAIMER.md",
+    "CONTRIBUTING.md",
+    "README.md"
+  ],
+  "scripts": {
+    "start": "node ./bin/ytdlm.js",
+    "serve": "node ./bin/ytdlm.js serve",
+    "test": "node ./test/verify.js"
+  },
+  "keywords": [
+    "sabr",
+    "ump",
+    "opus",
+    "webm",
+    "audio-stream",
+    "discord-bot",
+    "discord-music",
+    "lavaplayer",
+    "ytdlm"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "GPL-3.0-only"
+}
