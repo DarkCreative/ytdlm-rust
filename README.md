@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/assets/ytdlm-banner.svg" alt="ytdlm — Rust audio streaming toolkit" width="100%">
+<img src="docs/assets/ytdlm-hero.png" alt="Studio headphones and an audio waveform on a laptop" width="100%">
 
 # ytdlm-rust
 
@@ -29,9 +29,9 @@ Stream live WebM/Opus audio, save seekable files, look up video details, or sear
 - **Build integrations** with the async Rust library, optional HTTP gateway, or the JavaScript and Python clients.
 
 <div align="center">
-  <img src="docs/assets/stream-flow.svg" alt="From video search or URL to a WebM or Opus stream" width="31%">
-  <img src="docs/assets/toolkit.svg" alt="The CLI, Rust library, and HTTP gateway" width="31%">
-  <img src="docs/assets/playback.svg" alt="Playback controls for seeking, looping, and speed" width="31%">
+  <img src="docs/assets/streaming-studio.png" alt="Headphones beside a live audio waveform" width="31%">
+  <img src="docs/assets/developer-workspace.png" alt="Developer workspace with the Rust audio toolkit" width="31%">
+  <img src="docs/assets/playback-controls.png" alt="Audio playback controls and seek position" width="31%">
 </div>
 
 <p align="center"><sub>Find a video · Choose an interface · Control playback</sub></p>
