@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="690" viewBox="0 0 1160 690" role="img" aria-labelledby="title desc">
+  <title id="title">Rust and JavaScript CLI benchmark comparison</title>
+  <desc id="desc">Rust median time as a percentage of JavaScript median time across six paired CLI benchmarks, plus streaming throughput comparison.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1420"/><stop offset="1" stop-color="#111c29"/></linearGradient>
+    <linearGradient id="rust" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#34d399"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
+  </defs>
+  <rect width="1160" height="690" rx="22" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1158" height="688" rx="21" fill="none" stroke="#263445"/>
+
+  <text x="52" y="62" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="27" font-weight="700">CLI performance snapshot</text>
+  <text x="52" y="92" fill="#9aaabd" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">Median elapsed time · Rust as a share of JavaScript · lower is faster</text>
+  <rect x="922" y="39" width="185" height="36" rx="18" fill="#18283a" stroke="#31445a"/>
+  <circle cx="943" cy="57" r="5" fill="#38bdf8"/>
+  <text x="958" y="62" fill="#dbe7f2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">12 paired runs</text>
+
+  <text x="52" y="145" fill="#71849a" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">WORKLOAD</text>
+  <text x="318" y="145" fill="#71849a" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">RUST / JS MEDIAN</text>
+  <text x="871" y="145" fill="#71849a" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">MEDIAN TIME · JS → RUST</text>
+
+  <g stroke="#263445" stroke-width="1">
+    <path d="M318 164v360"/><path d="M443 164v360"/><path d="M568 164v360"/><path d="M693 164v360"/><path d="M818 164v360"/>
+    <path d="M42 218h1076"/><path d="M42 273h1076"/><path d="M42 328h1076"/><path d="M42 383h1076"/><path d="M42 438h1076"/><path d="M42 493h1076"/>
+  </g>
+  <g fill="#71849a" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" text-anchor="middle">
+    <text x="318" y="160">0%</text><text x="443" y="160">25%</text><text x="568" y="160">50%</text><text x="693" y="160">75%</text><text x="818" y="160">100%</text>
+  </g>
+
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="52" y="195" fill="#e2e8f0" font-size="15" font-weight="600">Process startup</text><rect x="318" y="178" width="500" height="18" rx="9" fill="#263445"/><rect x="318" y="178" width="165" height="18" rx="9" fill="url(#rust)"/><text x="495" y="192" fill="#9ee9d1" font-size="13" font-weight="700">33%</text><text x="871" y="194" fill="#d4deea" font-size="14">80.64 ms <tspan fill="#708198">→</tspan> <tspan fill="#67dcb2" font-weight="700">26.64 ms</tspan></text>
+    <text x="52" y="250" fill="#e2e8f0" font-size="15" font-weight="600">Video info</text><rect x="318" y="233" width="500" height="18" rx="9" fill="#263445"/><rect x="318" y="233" width="214.5" height="18" rx="9" fill="url(#rust)"/><text x="544" y="247" fill="#9ee9d1" font-size="13" font-weight="700">43%</text><text x="871" y="249" fill="#d4deea" font-size="14">714.44 ms <tspan fill="#708198">→</tspan> <tspan fill="#67dcb2" font-weight="700">306.57 ms</tspan></text>
+    <text x="52" y="305" fill="#e2e8f0" font-size="15" font-weight="600">Search</text><rect x="318" y="288" width="500" height="18" rx="9" fill="#263445"/><rect x="318" y="288" width="266" height="18" rx="9" fill="url(#rust)"/><text x="596" y="302" fill="#9ee9d1" font-size="13" font-weight="700">53%</text><text x="871" y="304" fill="#d4deea" font-size="14">939.22 ms <tspan fill="#708198">→</tspan> <tspan fill="#67dcb2" font-weight="700">499.90 ms</tspan></text>
+    <text x="52" y="360" fill="#e2e8f0" font-size="15" font-weight="600">Stream · first byte</text><rect x="318" y="343" width="500" height="18" rx="9" fill="#263445"/><rect x="318" y="343" width="277" height="18" rx="9" fill="url(#rust)"/><text x="607" y="357" fill="#9ee9d1" font-size="13" font-weight="700">55%</text><text x="871" y="359" fill="#d4deea" font-size="14">834.84 ms <tspan fill="#708198">→</tspan> <tspan fill="#67dcb2" font-weight="700">462.27 ms</tspan></text>
+    <text x="52" y="415" fill="#e2e8f0" font-size="15" font-weight="600">Stream · 5-second window</text><rect x="318" y="398" width="500" height="18" rx="9" fill="#263445"/><rect x="318" y="398" width="268" height="18" rx="9" fill="url(#rust)"/><text x="598" y="412" fill="#9ee9d1" font-size="13" font-weight="700">54%</text><text x="871" y="414" fill="#d4deea" font-size="14">3.183 s <tspan fill="#708198">→</tspan> <tspan fill="#67dcb2" font-weight="700">1.705 s</tspan></text>
+    <text x="52" y="470" fill="#e2e8f0" font-size="15" font-weight="600">Complete 10.2 MB download</text><rect x="318" y="453" width="500" height="18" rx="9" fill="#263445"/><rect x="318" y="453" width="259" height="18" rx="9" fill="url(#rust)"/><text x="589" y="467" fill="#9ee9d1" font-size="13" font-weight="700">52%</text><text x="871" y="469" fill="#d4deea" font-size="14">3.365 s <tspan fill="#708198">→</tspan> <tspan fill="#67dcb2" font-weight="700">1.742 s</tspan></text>
+  </g>
+
+  <rect x="42" y="550" width="1076" height="91" rx="15" fill="#111f2c" stroke="#2b3e4e"/>
+  <rect x="42" y="550" width="4" height="91" rx="2" fill="#fb923c"/>
+  <text x="66" y="583" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700">STREAM THROUGHPUT AFTER FIRST CLUSTER</text>
+  <text x="66" y="611" fill="#93a4b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13">Higher is faster · same guest audio format</text>
+  <text x="760" y="604" fill="#d4deea" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">4.34 MB/s</text>
+  <path d="M864 598h73m-10-8 10 8-10 8" fill="none" stroke="#8aa0b5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="958" y="604" fill="#67dcb2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">8.17 MB/s</text>
+  <text x="958" y="623" fill="#85dfc2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">1.88× higher</text>
+
+  <circle cx="54" cy="664" r="5" fill="#263445"/><text x="68" y="669" fill="#8091a5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">JavaScript baseline = 100% · Rust bars show measured median time as a share of that baseline</text>
+</svg>
+
