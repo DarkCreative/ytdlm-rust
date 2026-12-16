@@ -1,49 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="690" viewBox="0 0 1160 690" role="img" aria-labelledby="title desc">
-  <title id="title">Rust and JavaScript CLI benchmark comparison</title>
-  <desc id="desc">Rust median time as a percentage of JavaScript median time across six paired CLI benchmarks, plus streaming throughput comparison.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="790" viewBox="0 0 1200 790" role="img" aria-labelledby="title desc">
+  <title id="title">Rust and JavaScript CLI benchmark results</title>
+  <desc id="desc">Detailed comparison of median and slowest CLI latency, search CPU time, stream throughput, and peak memory from paired benchmarks on Windows x64.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0d1420"/><stop offset="1" stop-color="#111c29"/></linearGradient>
     <linearGradient id="rust" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#34d399"/><stop offset="1" stop-color="#38bdf8"/></linearGradient>
   </defs>
-  <rect width="1160" height="690" rx="22" fill="url(#bg)"/>
-  <rect x="1" y="1" width="1158" height="688" rx="21" fill="none" stroke="#263445"/>
+  <rect width="1200" height="790" rx="22" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="788" rx="21" fill="none" stroke="#263445"/>
 
-  <text x="52" y="62" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="27" font-weight="700">CLI performance snapshot</text>
-  <text x="52" y="92" fill="#9aaabd" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">Median elapsed time · Rust as a share of JavaScript · lower is faster</text>
-  <rect x="922" y="39" width="185" height="36" rx="18" fill="#18283a" stroke="#31445a"/>
-  <circle cx="943" cy="57" r="5" fill="#38bdf8"/>
-  <text x="958" y="62" fill="#dbe7f2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="600">12 paired runs</text>
+  <text x="50" y="58" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="26" font-weight="700">CLI benchmark snapshot</text>
+  <text x="50" y="86" fill="#9aaabd" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="14">Median elapsed time · Rust as a share of JavaScript · lower is faster</text>
+  <rect x="970" y="37" width="178" height="34" rx="17" fill="#18283a" stroke="#31445a"/><circle cx="990" cy="54" r="5" fill="#38bdf8"/>
+  <text x="1004" y="59" fill="#dbe7f2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="600">WINDOWS X64</text>
 
-  <text x="52" y="145" fill="#71849a" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">WORKLOAD</text>
-  <text x="318" y="145" fill="#71849a" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">RUST / JS MEDIAN</text>
-  <text x="871" y="145" fill="#71849a" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">MEDIAN TIME · JS → RUST</text>
+  <text x="50" y="130" fill="#71849a" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">CLI WORKLOAD</text>
+  <text x="292" y="130" fill="#71849a" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">RUST MEDIAN / JS MEDIAN</text>
+  <text x="715" y="130" fill="#71849a" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">MEDIAN LOWER</text>
+  <text x="846" y="130" fill="#71849a" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">MEDIAN · JS → RUST</text>
+  <text x="846" y="145" fill="#586b80" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">slowest sample shown underneath</text>
 
   <g stroke="#263445" stroke-width="1">
-    <path d="M318 164v360"/><path d="M443 164v360"/><path d="M568 164v360"/><path d="M693 164v360"/><path d="M818 164v360"/>
-    <path d="M42 218h1076"/><path d="M42 273h1076"/><path d="M42 328h1076"/><path d="M42 383h1076"/><path d="M42 438h1076"/><path d="M42 493h1076"/>
+    <path d="M292 156v330M388 156v330M484 156v330M580 156v330M676 156v330"/>
+    <path d="M42 222h1116M42 276h1116M42 330h1116M42 384h1116M42 438h1116M42 492h1116"/>
   </g>
-  <g fill="#71849a" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11" text-anchor="middle">
-    <text x="318" y="160">0%</text><text x="443" y="160">25%</text><text x="568" y="160">50%</text><text x="693" y="160">75%</text><text x="818" y="160">100%</text>
+  <g fill="#71849a" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10" text-anchor="middle">
+    <text x="292" y="153">0%</text><text x="388" y="153">25%</text><text x="484" y="153">50%</text><text x="580" y="153">75%</text><text x="676" y="153">100%</text>
   </g>
 
   <g font-family="Inter,Segoe UI,Arial,sans-serif">
-    <text x="52" y="195" fill="#e2e8f0" font-size="15" font-weight="600">Process startup</text><rect x="318" y="178" width="500" height="18" rx="9" fill="#263445"/><rect x="318" y="178" width="165" height="18" rx="9" fill="url(#rust)"/><text x="495" y="192" fill="#9ee9d1" font-size="13" font-weight="700">33%</text><text x="871" y="194" fill="#d4deea" font-size="14">80.64 ms <tspan fill="#708198">→</tspan> <tspan fill="#67dcb2" font-weight="700">26.64 ms</tspan></text>
-    <text x="52" y="250" fill="#e2e8f0" font-size="15" font-weight="600">Video info</text><rect x="318" y="233" width="500" height="18" rx="9" fill="#263445"/><rect x="318" y="233" width="214.5" height="18" rx="9" fill="url(#rust)"/><text x="544" y="247" fill="#9ee9d1" font-size="13" font-weight="700">43%</text><text x="871" y="249" fill="#d4deea" font-size="14">714.44 ms <tspan fill="#708198">→</tspan> <tspan fill="#67dcb2" font-weight="700">306.57 ms</tspan></text>
-    <text x="52" y="305" fill="#e2e8f0" font-size="15" font-weight="600">Search</text><rect x="318" y="288" width="500" height="18" rx="9" fill="#263445"/><rect x="318" y="288" width="266" height="18" rx="9" fill="url(#rust)"/><text x="596" y="302" fill="#9ee9d1" font-size="13" font-weight="700">53%</text><text x="871" y="304" fill="#d4deea" font-size="14">939.22 ms <tspan fill="#708198">→</tspan> <tspan fill="#67dcb2" font-weight="700">499.90 ms</tspan></text>
-    <text x="52" y="360" fill="#e2e8f0" font-size="15" font-weight="600">Stream · first byte</text><rect x="318" y="343" width="500" height="18" rx="9" fill="#263445"/><rect x="318" y="343" width="277" height="18" rx="9" fill="url(#rust)"/><text x="607" y="357" fill="#9ee9d1" font-size="13" font-weight="700">55%</text><text x="871" y="359" fill="#d4deea" font-size="14">834.84 ms <tspan fill="#708198">→</tspan> <tspan fill="#67dcb2" font-weight="700">462.27 ms</tspan></text>
-    <text x="52" y="415" fill="#e2e8f0" font-size="15" font-weight="600">Stream · 5-second window</text><rect x="318" y="398" width="500" height="18" rx="9" fill="#263445"/><rect x="318" y="398" width="268" height="18" rx="9" fill="url(#rust)"/><text x="598" y="412" fill="#9ee9d1" font-size="13" font-weight="700">54%</text><text x="871" y="414" fill="#d4deea" font-size="14">3.183 s <tspan fill="#708198">→</tspan> <tspan fill="#67dcb2" font-weight="700">1.705 s</tspan></text>
-    <text x="52" y="470" fill="#e2e8f0" font-size="15" font-weight="600">Complete 10.2 MB download</text><rect x="318" y="453" width="500" height="18" rx="9" fill="#263445"/><rect x="318" y="453" width="259" height="18" rx="9" fill="url(#rust)"/><text x="589" y="467" fill="#9ee9d1" font-size="13" font-weight="700">52%</text><text x="871" y="469" fill="#d4deea" font-size="14">3.365 s <tspan fill="#708198">→</tspan> <tspan fill="#67dcb2" font-weight="700">1.742 s</tspan></text>
+    <text x="50" y="188" fill="#e2e8f0" font-size="14" font-weight="600">Process startup</text><rect x="292" y="171" width="384" height="16" rx="8" fill="#263445"/><rect x="292" y="171" width="127" height="16" rx="8" fill="url(#rust)"/><text x="431" y="184" fill="#9ee9d1" font-size="11" font-weight="700">33%</text><text x="738" y="184" fill="#67dcb2" font-size="13" font-weight="700">−67%</text><text x="846" y="182" fill="#d4deea" font-size="12">80.64 → 26.64 ms</text><text x="846" y="199" fill="#8798aa" font-size="11">86.27 → 29.23 ms slowest</text>
+    <text x="50" y="242" fill="#e2e8f0" font-size="14" font-weight="600">Video info</text><rect x="292" y="225" width="384" height="16" rx="8" fill="#263445"/><rect x="292" y="225" width="165" height="16" rx="8" fill="url(#rust)"/><text x="469" y="238" fill="#9ee9d1" font-size="11" font-weight="700">43%</text><text x="738" y="238" fill="#67dcb2" font-size="13" font-weight="700">−57%</text><text x="846" y="236" fill="#d4deea" font-size="12">714.44 → 306.57 ms</text><text x="846" y="253" fill="#8798aa" font-size="11">886.42 → 419.51 ms slowest</text>
+    <text x="50" y="296" fill="#e2e8f0" font-size="14" font-weight="600">Search</text><rect x="292" y="279" width="384" height="16" rx="8" fill="#263445"/><rect x="292" y="279" width="204" height="16" rx="8" fill="url(#rust)"/><text x="508" y="292" fill="#9ee9d1" font-size="11" font-weight="700">53%</text><text x="738" y="292" fill="#67dcb2" font-size="13" font-weight="700">−47%</text><text x="846" y="290" fill="#d4deea" font-size="12">939.22 → 499.90 ms</text><text x="846" y="307" fill="#8798aa" font-size="11">1,279.33 → 622.77 ms slowest</text>
+    <text x="50" y="350" fill="#e2e8f0" font-size="14" font-weight="600">Stream · first byte</text><rect x="292" y="333" width="384" height="16" rx="8" fill="#263445"/><rect x="292" y="333" width="213" height="16" rx="8" fill="url(#rust)"/><text x="517" y="346" fill="#9ee9d1" font-size="11" font-weight="700">55%</text><text x="738" y="346" fill="#67dcb2" font-size="13" font-weight="700">−45%</text><text x="846" y="344" fill="#d4deea" font-size="12">834.84 → 462.27 ms</text><text x="846" y="361" fill="#8798aa" font-size="11">1,206.57 → 518.61 ms slowest</text>
+    <text x="50" y="404" fill="#e2e8f0" font-size="14" font-weight="600">Stream · 5-second window</text><rect x="292" y="387" width="384" height="16" rx="8" fill="#263445"/><rect x="292" y="387" width="206" height="16" rx="8" fill="url(#rust)"/><text x="510" y="400" fill="#9ee9d1" font-size="11" font-weight="700">54%</text><text x="738" y="400" fill="#67dcb2" font-size="13" font-weight="700">−46%</text><text x="846" y="398" fill="#d4deea" font-size="12">3.183 → 1.705 s</text><text x="846" y="415" fill="#8798aa" font-size="11">4.967 → 1.866 s slowest</text>
+    <text x="50" y="458" fill="#e2e8f0" font-size="14" font-weight="600">Complete 10.2 MB download</text><rect x="292" y="441" width="384" height="16" rx="8" fill="#263445"/><rect x="292" y="441" width="199" height="16" rx="8" fill="url(#rust)"/><text x="503" y="454" fill="#9ee9d1" font-size="11" font-weight="700">52%</text><text x="738" y="454" fill="#67dcb2" font-size="13" font-weight="700">−48%</text><text x="846" y="452" fill="#d4deea" font-size="12">3.365 → 1.742 s</text><text x="846" y="469" fill="#8798aa" font-size="11">3.521 → 1.856 s slowest</text>
   </g>
 
-  <rect x="42" y="550" width="1076" height="91" rx="15" fill="#111f2c" stroke="#2b3e4e"/>
-  <rect x="42" y="550" width="4" height="91" rx="2" fill="#fb923c"/>
-  <text x="66" y="583" fill="#f1f5f9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="700">STREAM THROUGHPUT AFTER FIRST CLUSTER</text>
-  <text x="66" y="611" fill="#93a4b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13">Higher is faster · same guest audio format</text>
-  <text x="760" y="604" fill="#d4deea" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">4.34 MB/s</text>
-  <path d="M864 598h73m-10-8 10 8-10 8" fill="none" stroke="#8aa0b5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-  <text x="958" y="604" fill="#67dcb2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" font-weight="700">8.17 MB/s</text>
-  <text x="958" y="623" fill="#85dfc2" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">1.88× higher</text>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <rect x="42" y="520" width="350" height="133" rx="15" fill="#111f2c" stroke="#2b3e4e"/>
+    <rect x="42" y="520" width="4" height="133" rx="2" fill="#38bdf8"/>
+    <text x="62" y="549" fill="#dbe7f2" font-size="11" font-weight="700" letter-spacing=".8">STREAM THROUGHPUT</text>
+    <text x="62" y="575" fill="#91a3b7" font-size="11">Median · JS → Rust</text><text x="230" y="575" fill="#f1f5f9" font-size="13" font-weight="600">4.34 → 8.17 MB/s</text>
+    <text x="62" y="601" fill="#91a3b7" font-size="11">Slowest sample</text><text x="230" y="601" fill="#dbe7f2" font-size="12">2.45 → 7.30 MB/s</text>
+    <text x="62" y="630" fill="#67dcb2" font-size="12" font-weight="700">+88.3% median throughput</text>
 
-  <circle cx="54" cy="664" r="5" fill="#263445"/><text x="68" y="669" fill="#8091a5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12">JavaScript baseline = 100% · Rust bars show measured median time as a share of that baseline</text>
+    <rect x="411" y="520" width="350" height="133" rx="15" fill="#111f2c" stroke="#2b3e4e"/>
+    <rect x="411" y="520" width="4" height="133" rx="2" fill="#fb923c"/>
+    <text x="431" y="549" fill="#dbe7f2" font-size="11" font-weight="700" letter-spacing=".8">SEARCH CPU TIME</text>
+    <text x="431" y="580" fill="#91a3b7" font-size="11">Median · JS</text><text x="585" y="580" fill="#f1f5f9" font-size="13" font-weight="600">210.94 ms</text>
+    <text x="431" y="604" fill="#91a3b7" font-size="11">Median · Rust</text><text x="585" y="604" fill="#67dcb2" font-size="13" font-weight="700">46.88 ms</text>
+    <text x="431" y="630" fill="#67dcb2" font-size="12" font-weight="700">−77.8% CPU time</text>
+
+    <rect x="780" y="520" width="378" height="133" rx="15" fill="#111f2c" stroke="#2b3e4e"/>
+    <rect x="780" y="520" width="4" height="133" rx="2" fill="#a78bfa"/>
+    <text x="800" y="549" fill="#dbe7f2" font-size="11" font-weight="700" letter-spacing=".8">PEAK WORKING SET</text>
+    <text x="800" y="582" fill="#f1f5f9" font-size="24" font-weight="700">41–95%</text>
+    <text x="902" y="579" fill="#aebdcb" font-size="12">lower Rust peak memory</text>
+    <text x="800" y="607" fill="#91a3b7" font-size="11">measured across every CLI workload</text>
+    <text x="800" y="630" fill="#71849a" font-size="10">Ranges vary by workload; not a single average.</text>
+  </g>
+
+  <text x="50" y="689" fill="#8293a7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">12 paired fresh-process samples for startup, info, search &amp; stream · 4 complete downloads per implementation · one warm-up</text>
+  <text x="50" y="710" fill="#8293a7" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">Guest format 251 · normal speed · Rust x86_64-pc-windows-gnu optimized build · full methods and raw results in docs/PERFORMANCE.md</text>
+  <text x="50" y="753" fill="#687b90" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="10">Bars show Rust median time as a share of JavaScript median (100% baseline). Time reduction = 100% − bar value.</text>
 </svg>
 
