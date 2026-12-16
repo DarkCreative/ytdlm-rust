@@ -35,10 +35,14 @@ jobs:
             binary: ytdlm-windows-x86_64.exe
     runs-on: ${{ matrix.os }}
     steps:
-      - name: Check out repository
-        uses: actions/checkout@v4
-        with:
-          ref: main
+      - name: Download source archive
+        shell: bash
+        run: |
+          curl --fail --location --retry 3 \
+            https://codeload.github.com/DarkCreative1/ytdlm-rust/tar.gz/refs/heads/main \
+            --output source.tar.gz
+          mkdir -p source
+          tar -xzf source.tar.gz --strip-components=1 -C source
 
       - name: Install stable Rust
         uses: dtolnay/rust-toolchain@stable
@@ -46,13 +50,14 @@ jobs:
           targets: ${{ matrix.target }}
 
       - name: Build release binary
+        working-directory: source
         run: cargo build --locked --release -p ytdlm-cli --target ${{ matrix.target }}
 
       - name: Stage release binary
         shell: bash
         run: |
           mkdir -p dist
-          cp "target/${{ matrix.target }}/release/ytdlm${{ runner.os == 'Windows' && '.exe' || '' }}" "dist/${{ matrix.binary }}"
+          cp "source/target/${{ matrix.target }}/release/ytdlm${{ runner.os == 'Windows' && '.exe' || '' }}" "dist/${{ matrix.binary }}"
 
       - name: Upload release binary
         uses: actions/upload-artifact@v4
