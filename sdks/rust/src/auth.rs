@@ -128,10 +128,10 @@ impl AuthStore {
         tokio::task::spawn_blocking(move || {
             save_atomically(&path, &contents, protect_parent_directory)
         })
-            .await
-            .map_err(|error| {
-                YtdlmError::Authentication(format!("auth file worker failed: {error}"))
-            })??;
+        .await
+        .map_err(|error| {
+            YtdlmError::Authentication(format!("auth file worker failed: {error}"))
+        })??;
         Ok(())
     }
 
