@@ -114,7 +114,7 @@ jobs:
           python -m build
 
       - name: Publish to PyPI (OIDC Trusted Publisher or PYPI_API_TOKEN)
-        uses: pypa/gh-action-pypi-publish@v1.14.1
+        uses: pypa/gh-action-pypi-publish@v1.14.3
         with:
           packages-dir: sdks/python/dist/
           password: ${{ secrets.PYPI_API_TOKEN }}
