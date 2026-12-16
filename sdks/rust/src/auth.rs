@@ -60,12 +60,16 @@ impl fmt::Debug for AuthTokens {
 #[derive(Clone)]
 pub struct AuthStore {
     path: PathBuf,
+    protect_parent_directory: bool,
 }
 
 impl AuthStore {
     #[must_use]
     pub fn new(path: impl Into<PathBuf>) -> Self {
-        Self { path: path.into() }
+        Self {
+            path: path.into(),
+            protect_parent_directory: false,
+        }
     }
 
     #[must_use]
@@ -111,6 +115,7 @@ impl AuthStore {
 
     pub async fn save(&self, tokens: &AuthTokens) -> Result<()> {
         let path = self.path.clone();
+        let protect_parent_directory = self.protect_parent_directory;
         let stored = StoredAuth {
             access_token: tokens.access_token.expose_secret().to_owned(),
             refresh_token: tokens
@@ -120,7 +125,9 @@ impl AuthStore {
             expires_at_unix_ms: tokens.expires_at_unix_ms,
         };
         let contents = serde_json::to_vec_pretty(&stored)?;
-        tokio::task::spawn_blocking(move || save_atomically(&path, &contents))
+        tokio::task::spawn_blocking(move || {
+            save_atomically(&path, &contents, protect_parent_directory)
+        })
             .await
             .map_err(|error| {
                 YtdlmError::Authentication(format!("auth file worker failed: {error}"))
@@ -152,7 +159,10 @@ impl Default for AuthStore {
                     .map(|directories| directories.home_dir().join(".ytdlm"))
             })
             .unwrap_or_else(|| PathBuf::from(".ytdlm"));
-        Self::new(config_dir.join("auth.json"))
+        Self {
+            path: config_dir.join("auth.json"),
+            protect_parent_directory: true,
+        }
     }
 }
 
@@ -165,7 +175,11 @@ struct StoredAuth {
     expires_at_unix_ms: Option<u64>,
 }
 
-fn save_atomically(path: &Path, contents: &[u8]) -> std::io::Result<()> {
+fn save_atomically(
+    path: &Path,
+    contents: &[u8],
+    protect_parent_directory: bool,
+) -> std::io::Result<()> {
     use std::io::Write;
 
     let parent = path
@@ -173,7 +187,9 @@ fn save_atomically(path: &Path, contents: &[u8]) -> std::io::Result<()> {
         .filter(|parent| !parent.as_os_str().is_empty())
         .unwrap_or(Path::new("."));
     std::fs::create_dir_all(parent)?;
-    set_private_permissions(parent, true)?;
+    if protect_parent_directory {
+        set_private_permissions(parent, true)?;
+    }
     let mut temp = tempfile::Builder::new()
         .prefix(".auth-")
         .tempfile_in(parent)?;
