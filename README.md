@@ -183,5 +183,5 @@ Some JavaScript checks use the network and depend on the external service being 
 
 ## 📄 License
 
-The project is licensed under the [GNU General Public License v3.0](LICENSE). The original MIT license notice is preserved in [LICENSE-MIT](LICENSE-MIT).
+This repository is distributed under the [GNU General Public License v3.0 only (GPL-3.0-only)](LICENSE). The original MIT copyright and license notice for inherited code from [yt-dlm/ytdlm](https://github.com/yt-dlm/ytdlm) is preserved in [LICENSE-MIT](LICENSE-MIT). See [DISCLAIMER.md](DISCLAIMER.md) for the project usage notice.
 
