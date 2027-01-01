@@ -563,7 +563,10 @@ fn make_program(source: String) -> PlayerProgram {
             digits.parse().ok()
         })
         .unwrap_or(FALLBACK_SIGNATURE_TIMESTAMP);
-    let player_hash = format!("{:x}", Sha256::digest(source.as_bytes()));
+    let player_hash = Sha256::digest(source.as_bytes())
+        .iter()
+        .map(|b| format!("{b:02x}"))
+        .collect::<String>();
     PlayerProgram {
         source: Arc::from(source),
         signature_timestamp,

@@ -27,9 +27,15 @@ fn main() {
         "stream" => {
             let mut hash = Sha256::new();
             offline::stream(&packets, Some(&mut hash));
-            format!("{:x}", hash.finalize())
+            hash.finalize()
+                .iter()
+                .map(|b| format!("{b:02x}"))
+                .collect::<String>()
         }
-        "seekable" => format!("{:x}", Sha256::digest(offline::seekable(&packets))),
+        "seekable" => Sha256::digest(offline::seekable(&packets))
+            .iter()
+            .map(|b| format!("{b:02x}"))
+            .collect::<String>(),
         _ => panic!("unknown resource workload"),
     };
     let run = || match case {

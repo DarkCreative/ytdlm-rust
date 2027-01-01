@@ -153,7 +153,10 @@ fn file_case(segments: &[UmpSegment], count: u32) -> Value {
             let mut bytes = Vec::new();
             output.read_to_end(&mut bytes).unwrap();
             assert_eq!(info.bytes_written, bytes.len() as u64);
-            let digest = format!("{:x}", Sha256::digest(bytes));
+            let digest = Sha256::digest(bytes)
+                .iter()
+                .map(|b| format!("{b:02x}"))
+                .collect::<String>();
             if round == 0 {
                 checksum = digest;
             } else {
@@ -180,7 +183,7 @@ fn main() {
     let mut hash = Sha256::new();
     let totals = stream(&packets, Some(&mut hash));
     let stream_times = samples(8, count, || stream(&packets, None));
-    let mut results = json!({"stream":{"times":stream_times, "hash":format!("{:x}",hash.finalize()), "totals": totals}});
+    let mut results = json!({"stream":{"times":stream_times, "hash":hash.finalize().iter().map(|b| format!("{b:02x}")).collect::<String>(), "totals": totals}});
     for (name, unknown) in [("fragmented", false), ("unknown", true)] {
         let parts = fragments(&segments, unknown);
         let mut hash = Sha256::new();
@@ -188,8 +191,7 @@ fn main() {
         let times = samples(if unknown { 1 } else { 8 }, count, || {
             assemble(parts.iter().cloned(), None)
         });
-        results[name] =
-            json!({"times":times, "hash": format!("{:x}",hash.finalize()), "totals":totals});
+        results[name] = json!({"times":times, "hash": hash.finalize().iter().map(|b| format!("{b:02x}")).collect::<String>(), "totals":totals});
     }
     let cues: Vec<_> = (0..2048)
         .map(|i| CuePoint {
@@ -197,10 +199,16 @@ fn main() {
             cluster_offset: 4096 + i * 76813,
         })
         .collect();
-    let hash = format!("{:x}", Sha256::digest(build_webm_cues(&cues, 1).unwrap()));
+    let hash = Sha256::digest(build_webm_cues(&cues, 1).unwrap())
+        .iter()
+        .map(|b| format!("{b:02x}"))
+        .collect::<String>();
     let times = samples(16, count, || build_webm_cues(&cues, 1).unwrap());
     results["cues"] = json!({"times":times, "hash":hash});
-    let hash = format!("{:x}", Sha256::digest(seekable(&packets)));
+    let hash = Sha256::digest(seekable(&packets))
+        .iter()
+        .map(|b| format!("{b:02x}"))
+        .collect::<String>();
     let times = samples(3, count, || seekable(&packets));
     results["seekable"] = json!({"times":times, "hash":hash});
     results["file"] = file_case(&segments, count);

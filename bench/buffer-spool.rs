@@ -42,7 +42,7 @@ async fn adaptive_buffer_staging() {
             );
             let (bytes, stats) = spool.finalize_buffer(duration_ms, 1.0).await.unwrap();
             let ms = start.elapsed().as_secs_f64() * 1000.0;
-            let hash = format!("{:x}", Sha256::digest(&bytes));
+            let hash = Sha256::digest(&bytes).iter().map(|b| format!("{b:02x}")).collect::<String>();
             assert_eq!(bytes.len() as u64, stats.bytes_written);
             if let Some(expected) = &expected {
                 assert_eq!(expected, &hash);
