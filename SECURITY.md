@@ -2,7 +2,7 @@
 
 ## Scope and supported versions
 
-This policy covers the `DarkCreative1/ytdlm-rust` repository: the native Rust library (`sdks/rust`), CLI (`crates/ytdlm-cli`), optional HTTP gateway, JavaScript implementation and bundled SDKs.
+This policy covers the `DarkCreative/ytdlm-rust` repository: the native Rust library (`sdks/rust`), CLI (`crates/ytdlm-cli`), optional HTTP gateway, JavaScript implementation and bundled SDKs.
 
 Security triage prioritizes the latest published version of each maintained component and reproducible issues on the current default branch.
 
@@ -12,12 +12,12 @@ Security triage prioritizes the latest published version of each maintained comp
 | Node.js package (`@ytdlm/ytdlm`) | 1.1.1 | Current checked-in version |
 | Older versions | — | Best effort; no guaranteed backports |
 
-These are source manifest versions, not a statement that binaries or packages have been released. See [GitHub Releases](https://github.com/DarkCreative1/ytdlm-rust/releases) for published artifacts. No fixed support window or response-time SLA is promised.
+These are source manifest versions, not a statement that binaries or packages have been released. See [GitHub Releases](https://github.com/DarkCreative/ytdlm-rust/releases) for published artifacts. No fixed support window or response-time SLA is promised.
 
 ## Reporting a vulnerability
 
-1. Prefer [GitHub private vulnerability reporting](https://github.com/DarkCreative1/ytdlm-rust/security/advisories/new) if it is enabled for this repository.
-2. If private reporting is unavailable, look for a contact channel on the [maintainer's GitHub profile](https://github.com/DarkCreative1). If necessary, open a [GitHub issue](https://github.com/DarkCreative1/ytdlm-rust/issues/new) requesting a private reporting channel **without** describing the vulnerability publicly.
+1. Prefer [GitHub private vulnerability reporting](https://github.com/DarkCreative/ytdlm-rust/security/advisories/new) if it is enabled for this repository.
+2. If private reporting is unavailable, look for a contact channel on the [maintainer's GitHub profile](https://github.com/DarkCreative). If necessary, open a [GitHub issue](https://github.com/DarkCreative/ytdlm-rust/issues/new) requesting a private reporting channel **without** describing the vulnerability publicly.
 3. Share the component and version or commit, operating system and relevant configuration, affected behavior, likely impact, and a minimal, sanitized reproduction through the private channel.
 4. Coordinate disclosure with the maintainer where practical. Do not publish active credentials, personal data or sensitive exploit details in public issues, pull requests or logs.
 
@@ -40,4 +40,4 @@ Please test only systems and accounts you own or are authorized to assess. Do no
 - Keep Rust, Node.js and optional FFmpeg dependencies up to date. Prefer verifiable project release artifacts or builds from reviewed source.
 - Use only media you are authorized to access. The project is limited to unencrypted streams and does not accept contributions intended to circumvent DRM.
 
-For ordinary bugs, use the [issue tracker](https://github.com/DarkCreative1/ytdlm-rust/issues). For contribution requirements, see [CONTRIBUTING.md](CONTRIBUTING.md).
+For ordinary bugs, use the [issue tracker](https://github.com/DarkCreative/ytdlm-rust/issues). For contribution requirements, see [CONTRIBUTING.md](CONTRIBUTING.md).
