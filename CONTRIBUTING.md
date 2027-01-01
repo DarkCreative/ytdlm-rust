@@ -36,7 +36,7 @@ Please follow these rules in code, tests, examples, issues, and pull requests:
 
 1. **Fork & Clone** the repository:
    ```bash
-   git clone https://github.com/DarkCreative1/ytdlm-rust.git
+   git clone https://github.com/DarkCreative/ytdlm-rust.git
    cd ytdlm-rust
    ```
 2. **Run the Verification Suites**:

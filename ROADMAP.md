@@ -45,4 +45,4 @@ The project works with unencrypted media streams and does not pursue DRM circumv
 
 ## Get involved
 
-Suggest a priority or report a reproducible problem in the [GitHub issue tracker](https://github.com/DarkCreative1/ytdlm-rust/issues). For implementation contributions, read [CONTRIBUTING.md](CONTRIBUTING.md) first. Roadmap items may be refined or reprioritized based on feedback and maintainer capacity.
+Suggest a priority or report a reproducible problem in the [GitHub issue tracker](https://github.com/DarkCreative/ytdlm-rust/issues). For implementation contributions, read [CONTRIBUTING.md](CONTRIBUTING.md) first. Roadmap items may be refined or reprioritized based on feedback and maintainer capacity.
