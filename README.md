@@ -14,13 +14,13 @@ Stream live WebM/Opus audio, save seekable files, look up video details, or sear
   <img src="https://img.shields.io/badge/edition-2024-informational.svg" alt="Rust 2024 edition">
 </p>
 
-[![Rust CI](https://github.com/DarkCreative1/ytdlm-rust/actions/workflows/rust-build.yml/badge.svg)](https://github.com/DarkCreative1/ytdlm-rust/actions/workflows/rust-build.yml)
-![GitHub Stars](https://img.shields.io/github/stars/DarkCreative1/ytdlm-rust)
-![GitHub Forks](https://img.shields.io/github/forks/DarkCreative1/ytdlm-rust)
-![GitHub Issues](https://img.shields.io/github/issues/DarkCreative1/ytdlm-rust)
-![GitHub Downloads](https://img.shields.io/github/downloads/DarkCreative1/ytdlm-rust/total)
-![Last Commit](https://img.shields.io/github/last-commit/DarkCreative1/ytdlm-rust)
-![GitHub Release](https://img.shields.io/github/v/release/DarkCreative1/ytdlm-rust)
+[![Rust CI](https://github.com/DarkCreative/ytdlm-rust/actions/workflows/rust-build.yml/badge.svg)](https://github.com/DarkCreative/ytdlm-rust/actions/workflows/rust-build.yml)
+![GitHub Stars](https://img.shields.io/github/stars/DarkCreative/ytdlm-rust)
+![GitHub Forks](https://img.shields.io/github/forks/DarkCreative/ytdlm-rust)
+![GitHub Issues](https://img.shields.io/github/issues/DarkCreative/ytdlm-rust)
+![GitHub Downloads](https://img.shields.io/github/downloads/DarkCreative/ytdlm-rust/total)
+![Last Commit](https://img.shields.io/github/last-commit/DarkCreative/ytdlm-rust)
+![GitHub Release](https://img.shields.io/github/v/release/DarkCreative/ytdlm-rust)
 
 [Get started](#-get-started) · [CLI guide](#-command-line) · [Rust library](#-use-the-rust-library) · [HTTP gateway](#-http-gateway)
 
@@ -103,7 +103,7 @@ Add the library to your application's `Cargo.toml`:
 
 ```toml
 [dependencies]
-ytdlm-rs = { git = "https://github.com/DarkCreative1/ytdlm-rust" }
+ytdlm-rs = { git = "https://github.com/DarkCreative/ytdlm-rust" }
 futures-util = "0.3"
 tokio = { version = "1", features = ["full"] }
 ```
