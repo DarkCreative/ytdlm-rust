@@ -27,7 +27,7 @@ This code applies to project-related interactions, including GitHub issues, pull
 
 ## Reporting and moderation
 
-For conduct concerns, use an available private contact channel listed on the [maintainer's GitHub profile](https://github.com/DarkCreative1). Include a description, relevant links or evidence, and any immediate safety concerns. If no private channel is available, request one without publishing personal or sensitive information. Security vulnerabilities should follow [SECURITY.md](SECURITY.md) instead.
+For conduct concerns, use an available private contact channel listed on the [maintainer's GitHub profile](https://github.com/DarkCreative). Include a description, relevant links or evidence, and any immediate safety concerns. If no private channel is available, request one without publishing personal or sensitive information. Security vulnerabilities should follow [SECURITY.md](SECURITY.md) instead.
 
 The maintainer aims to handle reports discreetly and fairly within available capacity. Depending on the circumstances, responses may include a request to change behavior, a warning, removal of inappropriate content, limits on participation, or blocking serious or repeated violations. GitHub's own reporting tools may also be used where appropriate.
 

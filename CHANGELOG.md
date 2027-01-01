@@ -41,8 +41,8 @@ The checked-in [package.json](package.json) declares `@ytdlm/ytdlm` version 1.1.
 
 ## History and releases
 
-- [GitHub commit history](https://github.com/DarkCreative1/ytdlm-rust/commits/main/)
-- [Published releases](https://github.com/DarkCreative1/ytdlm-rust/releases)
+- [GitHub commit history](https://github.com/DarkCreative/ytdlm-rust/commits/main/)
+- [Published releases](https://github.com/DarkCreative/ytdlm-rust/releases)
 - [Rust / JavaScript feature parity](docs/RUST_PARITY.md)
 
 For future entries, record meaningful additions, changes, fixes, removals and security updates under Unreleased. Move relevant entries to a dated release section when a release is actually published. Preserve upstream attribution and document breaking changes explicitly.
