@@ -1,17 +1,25 @@
-# Legal Disclaimer, Copyright Notice & Contributor Protection
+# Project Usage Notice and Disclaimer
 
-## 1. Educational, Research & Non-Infringing Purpose
-`ytdlm` is an independent, open-source media protocol research library designed to study HTTP/UMP streaming transports and EBML/WebM container muxing.
-- **Zero Media Hosting**: This repository and its distributed packages contain **only source code**. They do not host, store, cache, index, or distribute any copyrighted audio, video, or multimedia streams.
-- **No DRM Circumvention**: This software interacts solely with standard, unencrypted HTTP/WebM media streams and does **not** decrypt, bypass, or circumvent any Digital Rights Management (DRM) or technical protection measures (such as Widevine, PlayReady, or FairPlay) under 17 U.S.C. § 1201.
-- **Substantial Non-Infringing Uses**: This tool is intended exclusively for lawful uses, including streaming user-owned content, Creative Commons licensed works, Public Domain media, and educational material.
+## 1. Project purpose
 
-## 2. Complete Exemption of Liability for Authors & Contributors
-Pursuant to the [MIT License](./LICENSE) and applicable international law:
-1. **No Liability for End-User Copyright Infringement**: Neither the original authors, maintainers, nor any open-source contributors ("Contributors") control, monitor, or direct how third-party end users deploy or use this software. Contributors shall **never be held vicariously, contributorily, or directly liable** for any copyright infringement, unauthorized redistribution, or Terms of Service violations committed by end users.
-2. **No Liability for Fines, Penalties, or Damages**: In no event shall any Author or Contributor be liable for any direct, indirect, statutory, civil, or administrative fines, penalties, monetary damages, legal fees, DMCA takedowns, or account/IP suspensions arising from the use or misuse of this software.
+ytdlm-rust is an independent, open-source toolkit for research and development involving audio streaming, HTTP/UMP transports and WebM/Opus containers. It is not affiliated with, endorsed by or sponsored by YouTube or Google.
 
-## 3. User Responsibility & Indemnification
-By downloading, installing, forking, contributing to, or using this software, you expressly agree that:
-- You will **only** use this software with content that you own, have explicit permission to stream/download, or that is in the Public Domain / licensed under Creative Commons.
-- You assume **100% of the legal risk and responsibility** for your actions and agree to **indemnify, defend, and hold harmless** all Authors and Contributors against any claims, lawsuits, fines, or liabilities resulting from your use or deployment of the software.
+The repository distributes software, not a hosted music or media catalog. The project is designed to work with unencrypted media streams; contributions intended to circumvent DRM are outside its scope.
+
+## 2. Responsible use
+
+Users are responsible for ensuring they have the necessary permissions to access, stream, download or redistribute media, and for complying with applicable law and service terms. Examples of intended uses include working with your own media, public-domain content, openly licensed content within the applicable license terms, or other content you are authorized to use.
+
+Do not include unauthorized copyrighted material or personal credentials in examples, test fixtures, issues or pull requests. See [CONTRIBUTING.md](CONTRIBUTING.md) and [SECURITY.md](SECURITY.md) for project guidelines.
+
+## 3. Software license and upstream attribution
+
+This repository is distributed under the [GNU General Public License v3.0 only (GPL-3.0-only)](LICENSE). The original MIT copyright and license notice for inherited code from [yt-dlm/ytdlm](https://github.com/yt-dlm/ytdlm) is retained in [LICENSE-MIT](LICENSE-MIT).
+
+This notice describes project scope and intended use; it does not modify the rights or obligations granted by the applicable software licenses.
+
+## 4. Warranty and liability
+
+The software is provided without warranty to the extent permitted by applicable law. For the actual warranty disclaimer and limitation of liability, refer to sections 15–17 of the [GNU General Public License v3.0](LICENSE) and any applicable upstream license notices.
+
+The project does not guarantee continued availability of external services, compatibility with future protocol changes, or fitness for a particular use. No provision of this notice is intended to override mandatory applicable law or an applicable software license.
