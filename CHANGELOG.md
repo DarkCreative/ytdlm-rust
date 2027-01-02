@@ -4,6 +4,8 @@ Notable changes to ytdlm-rust will be recorded here. Entries distinguish reposit
 
 ## [Unreleased]
 
+## Rust 2.1.0 (2027-01-02)
+
 ### Security
 
 - The HTTP gateway sends `Access-Control-Allow-Origin: *` only when an API key is configured. Set `YTDLM_CORS_ORIGIN` to allow a specific browser origin without a key.
