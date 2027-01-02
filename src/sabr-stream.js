@@ -91,6 +91,8 @@ function createSabrAudioStream(videoIdOrQuery, options = {}) {
 
   stream.speed = speed;
   stream.atempoFilter = atempoFilter;
+  // The failure also reaches the stream as an error; callers may never ask for info.
+  infoPromise.catch(() => {});
   stream.getInfo = () => infoPromise;
 
   let lastEmittedTc = -1;

@@ -5,7 +5,7 @@ const fs = require('fs');
 const path = require('path');
 const os = require('os');
 
-const CACHE_DIR = path.join(os.tmpdir(), 'ytdlm-player-cache');
+const CACHE_DIR = path.join(os.homedir(), '.cache', 'ytdlm-player');
 
 let cachedPlayerState = null;
 let loadingPromise = null;
@@ -44,7 +44,7 @@ async function getPlayerContext(forceRefresh = false) {
 
   loadingPromise = (async () => {
     try {
-      fs.mkdirSync(CACHE_DIR, { recursive: true });
+      fs.mkdirSync(CACHE_DIR, { recursive: true, mode: 0o700 });
     } catch (e) {}
 
     let playerHash = '5203c085';

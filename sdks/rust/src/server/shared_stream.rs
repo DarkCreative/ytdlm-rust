@@ -25,6 +25,9 @@ use tokio_util::sync::CancellationToken;
 use crate::{AudioFormat, SpeedMode, StreamOptions, TrackInfo};
 
 const READER_CHUNK_BYTES: usize = 64 * 1024;
+// Bounds on temporary disk use by shared audio spools.
+const MAX_SPOOL_BYTES: u64 = 512 * 1024 * 1024;
+const MAX_ACTIVE_SESSIONS: usize = 32;
 
 pub(super) type SharedByteStream = Pin<Box<dyn Stream<Item = io::Result<Bytes>> + Send + 'static>>;
 
@@ -168,6 +171,13 @@ impl SharedStreamRegistry {
             session.subscribers.fetch_add(1, Ordering::AcqRel);
             (session, None)
         } else {
+            sessions.retain(|_, session| session.strong_count() > 0);
+            if sessions.len() >= MAX_ACTIVE_SESSIONS {
+                return Err(SharedStreamError::Open {
+                    status: StatusCode::SERVICE_UNAVAILABLE,
+                    message: "too many active streams",
+                });
+            }
             let spool = Arc::new(NamedTempFile::new()?);
             let (state, _) = watch::channel(SessionSnapshot::default());
             let session = Arc::new(SharedSession {
@@ -435,6 +445,12 @@ async fn run_producer<F, Fut, S>(
             item = source.next() => match item {
                 Some(Ok(bytes)) if bytes.is_empty() => continue,
                 Some(Ok(bytes)) => {
+                    if written.saturating_add(bytes.len() as u64) > MAX_SPOOL_BYTES {
+                        break TerminalState::Failed {
+                            error: Arc::from("shared audio spool size limit reached"),
+                            open_error: None,
+                        };
+                    }
                     if let Err(error) = writer.write_all(&bytes).await {
                         break TerminalState::Failed {
                             error: Arc::from(error.to_string()),
