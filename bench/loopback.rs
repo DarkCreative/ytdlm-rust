@@ -156,7 +156,7 @@ async fn loopback_transport_benchmark() {
             output.rewind().await.unwrap();
             output.read_to_end(&mut media).await.unwrap();
             assert_eq!(stat.bytes_written, media.len() as u64);
-            samples.push(serde_json::json!({"file_ms":file_ms,"size":media.len(),"sha256":format!("{:x}",Sha256::digest(&media))}));
+            samples.push(serde_json::json!({"file_ms":file_ms,"size":media.len(),"sha256":Sha256::digest(&media).iter().map(|b| format!("{b:02x}")).collect::<String>()}));
         } else {
             let mut cluster_hash = Sha256::new();
             for range in &ranges {
@@ -169,7 +169,7 @@ async fn loopback_transport_benchmark() {
             let row = serde_json::json!({
                 "first_ms":ms(first.unwrap()), "complete_ms":ms(elapsed),
                 "post_cluster_MBps": (bytes_written - cluster_offset) as f64 / 1e6 / (elapsed - cluster_tick).as_secs_f64(),
-                "clusters_sha256":format!("{:x}",cluster_hash.finalize()),
+                "clusters_sha256":cluster_hash.finalize().iter().map(|b| format!("{b:02x}")).collect::<String>(),
                 "cluster_bytes": bytes_written - init.unwrap()
             });
             if round > 0 {
