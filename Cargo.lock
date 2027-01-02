@@ -2181,7 +2181,7 @@ dependencies = [
 
 [[package]]
 name = "ytdlm-cli"
-version = "2.0.0"
+version = "2.1.0"
 dependencies = [
  "clap",
  "futures-util",
@@ -2193,7 +2193,7 @@ dependencies = [
 
 [[package]]
 name = "ytdlm-rs"
-version = "2.0.0"
+version = "2.1.0"
 dependencies = [
  "axum",
  "base64",
