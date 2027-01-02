@@ -4,6 +4,13 @@ Notable changes to ytdlm-rust will be recorded here. Entries distinguish reposit
 
 ## [Unreleased]
 
+### Security
+
+- The HTTP gateway sends `Access-Control-Allow-Origin: *` only when an API key is configured. Set `YTDLM_CORS_ORIGIN` to allow a specific browser origin without a key.
+- The Rust gateway limits shared spools to 512 MiB each and 32 at a time.
+- The Node gateway compares API keys in constant time and no longer exits when a stream fails to start.
+- OAuth tokens are written with owner-only permissions; the player cache moved out of the shared temp directory.
+
 ### Documentation
 
 - Add a security reporting policy, community code of conduct, changelog and development roadmap.
