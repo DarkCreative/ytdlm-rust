@@ -218,12 +218,12 @@ async fn api_key_middleware(
     if request.method() == Method::OPTIONS {
         let mut response = Response::new(Body::empty());
         *response.status_mut() = StatusCode::NO_CONTENT;
-        apply_cors_headers(&mut response);
+        apply_cors_headers(&mut response, expected.is_some());
         return response;
     }
     let Some(expected) = expected else {
         let mut response = next.run(request).await;
-        apply_cors_headers(&mut response);
+        apply_cors_headers(&mut response, false);
         return response;
     };
     let supplied = request
@@ -244,7 +244,7 @@ async fn api_key_middleware(
         });
     if supplied.is_some_and(|supplied| constant_time_equal(expected.expose_secret(), supplied)) {
         let mut response = next.run(request).await;
-        apply_cors_headers(&mut response);
+        apply_cors_headers(&mut response, true);
         response
     } else {
         let mut response = (
@@ -252,15 +252,22 @@ async fn api_key_middleware(
             Json(json!({"error":"unauthorized"})),
         )
             .into_response();
-        apply_cors_headers(&mut response);
+        apply_cors_headers(&mut response, true);
         response
     }
 }
 
-fn apply_cors_headers(response: &mut Response) {
-    response
-        .headers_mut()
-        .insert("access-control-allow-origin", HeaderValue::from_static("*"));
+fn apply_cors_headers(response: &mut Response, has_api_key: bool) {
+    // Without an API key, other websites must not be able to read responses.
+    let origin = std::env::var("YTDLM_CORS_ORIGIN")
+        .ok()
+        .and_then(|value| HeaderValue::from_str(&value).ok())
+        .or_else(|| has_api_key.then(|| HeaderValue::from_static("*")));
+    if let Some(origin) = origin {
+        response
+            .headers_mut()
+            .insert("access-control-allow-origin", origin);
+    }
     response.headers_mut().insert(
         "access-control-allow-methods",
         HeaderValue::from_static("GET, HEAD, OPTIONS"),

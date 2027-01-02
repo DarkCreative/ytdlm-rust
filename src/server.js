@@ -1,6 +1,7 @@
 'use strict';
 
 const http = require('http');
+const crypto = require('crypto');
 const { createSabrAudioStream, createContinuousAudioStream } = require('./sabr-stream');
 const { resolveSabrContext, searchVideos } = require('./innertube');
 const { normalizePlaybackSpeed, buildAtempoFilter } = require('./webm');
@@ -26,7 +27,9 @@ function startServer(options = {}) {
   const apiKey = options.apiKey || process.env.YTDLM_API_KEY || null;
 
   const server = http.createServer(async (req, res) => {
-    res.setHeader('Access-Control-Allow-Origin', '*');
+    // Without an API key, other websites must not be able to read responses.
+    const corsOrigin = process.env.YTDLM_CORS_ORIGIN || (apiKey ? '*' : null);
+    if (corsOrigin) res.setHeader('Access-Control-Allow-Origin', corsOrigin);
     res.setHeader('Access-Control-Allow-Methods', 'GET, HEAD, OPTIONS');
     res.setHeader('Access-Control-Allow-Headers', 'Content-Type, Authorization, X-API-Key');
     res.setHeader('X-Content-Type-Options', 'nosniff');
@@ -41,7 +44,8 @@ function startServer(options = {}) {
       const provided =
         req.headers['x-api-key'] ||
         (req.headers['authorization'] || '').replace(/^Bearer\s+/i, '');
-      if (provided !== apiKey) {
+      const digest = (value) => crypto.createHash('sha256').update(String(value)).digest();
+      if (!crypto.timingSafeEqual(digest(provided), digest(apiKey))) {
         res.writeHead(401, { 'Content-Type': 'application/json; charset=utf-8' });
         res.end(JSON.stringify({ error: 'Unauthorized' }));
         return;

@@ -162,8 +162,9 @@ function loadStoredAuth() {
 
 function saveStoredAuth(tokenObj) {
   try {
-    fs.mkdirSync(CONFIG_DIR, { recursive: true });
-    fs.writeFileSync(AUTH_FILE, JSON.stringify(tokenObj, null, 2), 'utf8');
+    fs.mkdirSync(CONFIG_DIR, { recursive: true, mode: 0o700 });
+    fs.writeFileSync(AUTH_FILE, JSON.stringify(tokenObj, null, 2), { encoding: 'utf8', mode: 0o600 });
+    fs.chmodSync(AUTH_FILE, 0o600); // tighten files created by older versions
   } catch (e) {}
 }
 
