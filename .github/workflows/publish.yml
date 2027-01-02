@@ -54,7 +54,7 @@ jobs:
           cp "target/${{ matrix.target }}/release/ytdlm${{ runner.os == 'Windows' && '.exe' || '' }}" "dist/${{ matrix.binary }}"
 
       - name: Upload release binary
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ${{ matrix.binary }}
           path: dist/${{ matrix.binary }}
@@ -76,7 +76,7 @@ jobs:
           merge-multiple: true
 
       - name: Create or update GitHub Release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           tag_name: ${{ inputs.release_tag || github.ref_name }}
           generate_release_notes: true
